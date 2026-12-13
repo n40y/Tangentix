@@ -124,7 +124,7 @@ Clique sur les boutons en haut de l'écran pour insérer des symboles dans la zo
 | `(` `)` | parenthèses |
 
 ### Méthode 2 — Saisie directe
-Tu peux taper directement dans la zone de texte. Utilise la syntaxe Python/SymPy :
+On peut taper directement dans la zone de texte. Utiliser la syntaxe Python/SymPy :
 
 | Notation mathématique | Syntaxe à saisir |
 |-----------------------|------------------|
@@ -178,9 +178,9 @@ sqrt(4 - x**2)
 
 | Problème | Solution |
 |----------|----------|
-| `⚠️ Erreur` affiché | Vérifie la syntaxe (oubli de `*`, parenthèse non fermée…) |
+| `⚠️ Erreur` affiché | Vérifier la syntaxe (oubli de `*`, parenthèse non fermée…) |
 | Graphique vide | La fonction diverge peut-être trop vite sur l'intervalle |
-| Page ne s'affiche pas | Vérifie que le serveur tourne bien sur le port 8050 |
+| Page ne s'affiche pas | Vérifier que le serveur tourne  sur le port 8050 |
 
 ---
 
